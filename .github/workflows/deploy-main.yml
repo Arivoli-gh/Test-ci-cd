@@ -6,6 +6,7 @@ on:
     paths-ignore:
       - 'requests/**'      # object list pushes do not deploy
       - '.github/workflows/**' # changes is workflows do not deploy
+      - 'scripts/**'     # changes in scripts do not deploy
   workflow_dispatch:
 
 concurrency:

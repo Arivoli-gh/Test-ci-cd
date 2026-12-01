@@ -3,3 +3,4 @@
     #DEMO_DEV.APP.CUSTOMER_ORDERS
     #DEMO_DEV.APP.SALES_DT | DYNAMIC_TABLE          # optional "| TYPE"
     #DEMO_DEV.APP.MY_PROC(VARCHAR, NUMBER)          # functions/procedures need arg types
+DEMO_DEV.APP.VW_CUSTOMER_ORDER_DETAILS

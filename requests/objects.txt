@@ -3,4 +3,5 @@
     #DEMO_DEV.APP.CUSTOMER_ORDERS
     #DEMO_DEV.APP.SALES_DT | DYNAMIC_TABLE          # optional "| TYPE"
     #DEMO_DEV.APP.MY_PROC(VARCHAR, NUMBER)          # functions/procedures need arg types
+# FAILED: Could not get DDL for DEMO_DEV.APP.VW_CUSTOMER_ORDER_DETAILS. DYNAMIC_TABLE: 002003 (02000): SQL compilation error: | ICEBERG_TABLE: 002003 (02000): SQL compilation error: | EVENT_TABLE: 000002 (0A000): Unsupported feature 'EVENT_TABLE'. (r
 DEMO_DEV.APP.VW_CUSTOMER_ORDER_DETAILS
